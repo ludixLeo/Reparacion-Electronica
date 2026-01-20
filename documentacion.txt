@@ -1,0 +1,41 @@
+Autenticacion
+url: http://localhost:5000/api/auth
+
+Datoss JSON:
+{
+    "username": "valor",
+    "password": "valor"
+}
+
+REQUIERE ENVIAR EL TOKEN EN HEARDER DE LAS PETICIONES
+clave: Authorization
+Valor: Bearer TOKEN
+
+Método GET (MULTIPLES REGISTROS)
+url: http://localhost:5000/api/clientes?pages=1&cadena=
+
+Método GET (REGISTROS UNICOS)
+url: http://localhost:5000/api/clientes/id
+
+MÉTODO POST 
+url: http://localhost:5000/api/clientes
+Datos JSON:
+{
+    "nombre_cli": "",
+    "email_cli": "",
+    "telefono_cli": "",
+    "direccion_cli": "",
+}
+
+METODO PUT
+url: http://localhost:5000/api/clientes/id
+{
+    "nombre_cli": "",
+    "email_cli": "",
+    "telefono_cli": "",
+    "direccion_cli": "",
+}
+
+METODO DELETE
+url: http://localhost:5000/api/clientes/id
+
